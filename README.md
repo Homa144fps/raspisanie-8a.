@@ -1,1 +1,1 @@
-# raspisanie-8a.
+# raspisanie-8a
